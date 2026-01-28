@@ -1,5 +1,6 @@
 # Library A Content
 
+Changes
 This file represents the actual content/code of Library A.
 
 ## Features
